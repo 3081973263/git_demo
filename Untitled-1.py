@@ -6,9 +6,7 @@ class dog:
     def bark(self):
         return f"{self.name} says woof!"
 
-    def birthday(self):
-        self.age += 1
-        return f"Happy Birthday {self.name}! You are now {self.age} years old."
+
 
 while True:
     name = input("Enter your dog's name: ")
@@ -28,9 +26,15 @@ def main():
         my_dog = dog(name, age)
 
         print(my_dog.bark())
-        print(my_dog.birthday())
 
         another = input("Do you want to enter another dog? (yes/no): ")
         if another.lower() != 'yes':
             break
-    
+    #stm32c8t6
+def ball:
+    def __init__(self, color, size):
+        self.color = color
+        self.size = size
+
+    def roll(self):
+        return f"The {self.color} ball is rolling!"

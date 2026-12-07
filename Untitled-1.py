@@ -21,4 +21,16 @@ while True:
     another = input("Do you want to enter another dog? (yes/no): ")
     if another.lower() != 'yes':
         break
+def main():
+    while True:
+        name = input("Enter your dog's name: ")
+        age = int(input("Enter your dog's age: "))
+        my_dog = dog(name, age)
+
+        print(my_dog.bark())
+        print(my_dog.birthday())
+
+        another = input("Do you want to enter another dog? (yes/no): ")
+        if another.lower() != 'yes':
+            break
     

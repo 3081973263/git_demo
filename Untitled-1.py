@@ -38,3 +38,15 @@ def ball:
 
     def roll(self):
         return f"The {self.color} ball is rolling!"
+
+def mac():
+    while True:
+        color = input("Enter the ball's color: ")
+        size = input("Enter the ball's size: ")
+        my_ball = ball(color, size)
+
+        print(my_ball.roll())
+
+        another = input("Do you want to enter another ball? (yes/no): ")
+        if another.lower() != 'yes':
+            break
